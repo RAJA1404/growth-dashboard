@@ -1,0 +1,30 @@
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.summary-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.summary-card__title {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.summary-card__value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
